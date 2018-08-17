@@ -1,1 +1,1 @@
-Syed Razwanul Haque Nabil, Founder & CEO , [CRUX](https://www.cruxbd.com)
+[Syed Razwanul Haque Nabil](https://www.linkedin.com/in/nabilphysics/), Founder & CEO , [CRUX](https://www.cruxbd.com)
