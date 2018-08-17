@@ -2,7 +2,7 @@
 ## Course Plan with LAB Class at CRUX
 ### [www.cruxbd.com](https://www.cruxbd.com)
 [Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)
-Hour : 1
+</br>Hour : 1
 
 * What is IoT and its Use ?
 * ESP32 and Its board description , Input-Output , etc 
