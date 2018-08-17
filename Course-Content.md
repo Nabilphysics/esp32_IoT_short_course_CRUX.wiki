@@ -15,6 +15,5 @@ IoT involves extending internet connectivity beyond standard devices, such as de
 * https://esp-idf.readthedocs.io/en/latest/hw-reference/modules-and-boards.html
 
 ESP32 is a series of low-cost, low-power system on a chip microcontrollers with integrated Wi-Fi and dual-mode Bluetooth. The ESP32 series employs a Tensilica Xtensa LX6 microprocessor in both dual-core and single-core variations and includes in-built antenna switches, RF balun, power amplifier, low-noise receive amplifier, filters, and power-management modules. ESP32 is created and developed by Espressif Systems, a Shanghai-based Chinese company, and is manufactured by TSMC using their 40 nm process. It is a successor to the ESP8266 microcontroller. 
-![](https://www.google.com/search?q=esp32+block+diagram&client=opera&tbm=isch&source=iu&ictx=1&fir=R6yBmSploqVP9M%253A%252CLNpj9YPhgtFPHM%252C_&usg=AFrqEzeqq295-eMjq1mW3jkEZGlEhvf6NQ&sa=X&sqi=2&ved=2ahUKEwjzjJ60h_XcAhVGSX0KHdb7AcIQ9QEwAHoECAYQBA#imgrc=GWaAqZ0d3r7bbM:)
 
-Image
+![ESP32 Block Diagram ](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjf0uS5h_XcAhXIe30KHUkcC_oQjRx6BAgBEAU&url=http%3A%2F%2Fesp32.net%2F&psig=AOvVaw3E2tD-oQJGQZeKpQ6wwWdl&ust=1534628672085449)
