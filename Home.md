@@ -3,37 +3,37 @@
 ### [www.cruxbd.com](https://www.cruxbd.com)
 Hour : 1
 
-What is IoT and its Use ?
-ESP32 and Its board description , Input-Output , etc 
-CP210X Chip Install (if needed)
-Download and Install Arduino & ESP32 
-Blinking Code Upload 
+* What is IoT and its Use ?
+* ESP32 and Its board description , Input-Output , etc 
+* CP210X Chip Install (if needed)
+* Download and Install Arduino & ESP32 
+* Blinking Code Upload 
 
 Hour : 2
 
-Programming Options for ESP32
-Output and Input 
-LED Output and Button Input
-Serial Communication with PC
-ESP32 Touch
+* Programming Options for ESP32
+* Output and Input 
+* LED Output and Button Input
+* Serial Communication with PC
+* ESP32 Touch
 
 Hour : 3
 
-Control LED with Serial
-OLED 
-WiFI Station, Server , AP, Captive Portal 
-WiFi Scan & connect
+* Control LED with Serial
+* OLED 
+* WiFI Station, Server , AP, Captive Portal 
+* WiFi Scan & connect
 
 Hour : 4
 
-ADC read, Potentiometer Read, Temp Read
-Reading Weather Data using API
+* ADC read, Potentiometer Read, Temp Read
+* Reading Weather Data using API
 
 Hour : 5 , 6
 
-MQTT 
-WiFI Manager
-Making a Complete Project to Control 3 LED using Adafruit IoT
-Bluetooth Example
+* MQTT 
+* WiFI Manager
+* Making a Complete Project to Control 3 LED using Adafruit IoT
+* Bluetooth Example
 
 Extra : EEPROM, PWM, Motor Control Theory, Servo Control Theory , etc
