@@ -1,6 +1,7 @@
 # CRUX Internet of Things (IoT) Short Course - 6 Hours 
 ## Course Plan with LAB Class at CRUX
 ### [www.cruxbd.com](https://www.cruxbd.com)
+[Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)
 Hour : 1
 
 * What is IoT and its Use ?
