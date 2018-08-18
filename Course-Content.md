@@ -105,22 +105,22 @@ void loop() {
  
 Input, Output, PWM, Interrupt, WiFi AP, WiFi Scan, WiFi Connect, Web server, Bluetooth Normal, Bluetooth BLE, OTP, SD Card, HTTP Connection, File Server, SPI, SPIFFS, ESP NOW, DNS Server , etc
 
-**GPIO Output : **
-General Purpose Input Output (GPIO) . When HIGH output is 3.3V and 0 when LOW
+**GPIO Output : **<br>
+General Purpose Input Output (GPIO) . When HIGH output is 3.3V and 0 when LOW<br>
 
-In setup. Usually setup function contains code those are necessary for configure ESP32 Board. 
-Step 1 : pinMode(GPIO , OUTPUT);
-Step 2:  digitalWrite(GPIO , HIGH);
+In setup. Usually setup function contains code those are necessary for configure ESP32 Board. <br>
+Step 1 : pinMode(GPIO , OUTPUT);<br>
+Step 2:  digitalWrite(GPIO , HIGH);<br>
 
-if we need delay than call delay(ms) e.g. delay(1000) means wait 1 seconds or 1000 milliseconds
-we can use array to control multiple GPIO to create pattern output. e.g. running light
+if we need delay than call delay(ms) e.g. delay(1000) means wait 1 seconds or 1000 milliseconds<br>
+we can use array to control multiple GPIO to create pattern output. e.g. running light<br>
 
-**GPIO Input :** 
-We can use button input to call any event. 
+**GPIO Input :** <br>
+We can use button input to call any event.<br> 
 Circuit : A button has to connect with GPIO pin and GND. Input pullup should be activated. Teacher will explain about circuit and what is input pullup and pulldown.
-'''
+```
 pinMode(4, INPUT_PULLUP); 
 // GPIO 4 pin as input and also internally connected with HIGH to avoid noise
 uint8_t pinState = digitalRead(0);
 //uint8_t means 8 bit integer . digitalRead will read pin state(HIGH or LOW) of GPIO pin.
-''' 
+```
