@@ -80,3 +80,26 @@ Various company produce various ESP-32 based module for easy prototyping. Those 
  
 if you have installed ESP8266 previously use separate above link with comma.  
 ![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image2.png)
+4) Tools > Boards > Boards Manager > “Type ESP32” > Install 
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image9.png)
+
+**Test With LED Blinking Code :** 
+Attach LED with a 1K resistor . If your module have built-in LED than make sure you enter the right GPIO(General Purpose Input Output) Pin. Now copy and paste code and upload to board. 
+
+`
+int LED_PIN = 2;
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_PIN, OUTPUT);
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(LED_PIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+  delay(500);                   	
+  digitalWrite(LED_PIN, LOW);	// turn the LED off by making the voltage LOW
+  delay(500);                
+}
+`
+
+ 
