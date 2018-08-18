@@ -321,3 +321,12 @@ Step 6: Click + button > Toggle Switch  and than create three switch (onoff1, on
 ```
 Adafruit_MQTT_Subscribe onoffbutton1 = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNAME "/feeds/onoff1");
 ```
+Step 7: Upload code to ESP32 and open Serial Monitor and check<br>
+Step 8: Attach 3 Resistor Series with 3 LED in GPIO Pin 1,2,3 and check its working when you changing Toggle Button in adafruit website.<br>
+Step 9: Download MQTT Dashboard app in your smartphone<br>
+Step 10: Give necessary info same as io.adafruit.com and check everything working properly.<br>
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image1.png)
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image3.png)
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image4.png)
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image5.png)
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image8.png)
