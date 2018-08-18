@@ -315,3 +315,9 @@ void MQTT_connect() {
   }
 
 ```
+Step 4: From [Adafruit_MQTT_Subscribe onoffbutton1 = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNAME "/feeds/onoff1");](Adafruit_MQTT_Subscribe onoffbutton1 = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNAME "/feeds/onoff1");) copy AIO Key and paste in this code<br>
+Step 5: Click Dashboard > Actions > New Dashboard and give it a name(e.g. IoT_Switch)<br>
+Step 6: Click + button > Toggle Switch  and than create three switch (onoff1, onoff2, onoff3 ) make sure this name matches your code. e.g.
+```
+Adafruit_MQTT_Subscribe onoffbutton1 = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNAME "/feeds/onoff1");
+```
