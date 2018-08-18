@@ -86,7 +86,7 @@ if you have installed ESP8266 previously use separate above link with comma.
 **Test With LED Blinking Code :** 
 Attach LED with a 1K resistor . If your module have built-in LED than make sure you enter the right GPIO(General Purpose Input Output) Pin. Now copy and paste code and upload to board. 
 
-`
+```
 int LED_PIN = 2;
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
@@ -99,11 +99,6 @@ void loop() {
   delay(500);                   	
   digitalWrite(LED_PIN, LOW);	// turn the LED off by making the voltage LOW
   delay(500);                
-}
-`
-```
-function test() {
-  console.log("notice the blank line before this function?");
 }
 ```
  
