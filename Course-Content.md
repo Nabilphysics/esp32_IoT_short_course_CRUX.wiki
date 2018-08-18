@@ -20,7 +20,7 @@ ESP32 is a series of low-cost, low-power system on a chip microcontrollers with 
 
 **Features**
 Features of the ESP32 include the following:
-Processors:
+Processors:</br>
 CPU: Xtensa dual-core (or single-core) 32-bit LX6 microprocessor, operating at 160 or 240 MHz and performing at up to 600 DMIPS
 Ultra low power (ULP) co-processor
 Memory: 520 KiB SRAM
