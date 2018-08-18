@@ -27,32 +27,42 @@ Memory: 520 KiB SRAM<br>
 Wireless connectivity:<br>
 Wi-Fi: 802.11 b/g/n<br>
 Bluetooth: v4.2 BR/EDR and BLE<br>
-Peripheral interfaces:
-12-bit SAR ADC up to 18 channels
-2 × 8-bit DACs
-10 × touch sensors (capacitive sensing GPIOs)
-Temperature sensor
-4 × SPI
-2 × I²S interfaces
-2 × I²C interfaces
-3 × UART
-SD/SDIO/CE-ATA/MMC/eMMC host controller
-SDIO/SPI slave controller
-Ethernet MAC interface with dedicated DMA and IEEE 1588 Precision Time Protocol support
-CAN bus 2.0
-Infrared remote controller (TX/RX, up to 8 channels)
-Motor PWM
-LED PWM (up to 16 channels)
-Hall effect sensor
-Ultra low power analog pre-amplifier
-Security:
-IEEE 802.11 standard security features all supported, including WFA, WPA/WPA2 and WAPI
-Secure boot
-Flash encryption
-1024-bit OTP, up to 768-bit for customers
-Cryptographic hardware acceleration: AES, SHA-2, RSA, elliptic curve cryptography (ECC), random number generator (RNG)
-Power management:
-Internal low-dropout regulator
-Individual power domain for RTC
-5uA deep sleep current
-Wake up from GPIO interrupt, timer, ADC measurements, capacitive touch sensor interrupt
+Peripheral interfaces:<br>
+12-bit SAR ADC up to 18 channels<br>
+2 × 8-bit DACs<br>
+10 × touch sensors (capacitive sensing GPIOs)<br>
+Temperature sensor<br>
+4 × SPI<br>
+2 × I²S interfaces<br>
+2 × I²C interfaces<br>
+3 × UART<br>
+SD/SDIO/CE-ATA/MMC/eMMC host controller<br>
+SDIO/SPI slave controller<br>
+Ethernet MAC interface with dedicated DMA and IEEE 1588 Precision Time Protocol support<br>
+CAN bus 2.0<br>
+Infrared remote controller (TX/RX, up to 8 channels)<br>
+Motor PWM<br>
+LED PWM (up to 16 channels)<br>
+Hall effect sensor<br>
+Ultra low power analog pre-amplifier<br>
+Security:<br>
+IEEE 802.11 standard security features all supported, including WFA, WPA/WPA2 and WAPI<br>
+Secure boot<br>
+Flash encryption<br>
+1024-bit OTP, up to 768-bit for customers<br>
+Cryptographic hardware acceleration: AES, SHA-2, RSA, elliptic curve cryptography (ECC), random number generator (RNG)<br>
+Power management:<br>
+Internal low-dropout regulator<br>
+Individual power domain for RTC<br>
+5uA deep sleep current<br>
+Wake up from GPIO interrupt, timer, ADC measurements, capacitive touch sensor interrupt<br>
+
+### ### ESP 32 Module :
+* https://esp-idf.readthedocs.io/en/latest/hw-reference/modules-and-boards.html
+* https://www.youtube.com/watch?v=s12XuR7BJkw
+* https://www.youtube.com/watch?v=-769_YIeGmI
+
+Various company produce various ESP-32 based module for easy prototyping. Those boards includes USB communication, Power management, Display ,etc depends on manufacturer.
+
+### Module that we are using : <br>
+[http://s.click.aliexpress.com/e/cnLGXW0o](http://s.click.aliexpress.com/e/cnLGXW0o)
