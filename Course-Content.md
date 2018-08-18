@@ -72,10 +72,11 @@ Various company produce various ESP-32 based module for easy prototyping. Those 
 1) Install Arduino IDE from this link
    [https://www.arduino.cc/en/Main/Donate](https://www.arduino.cc/en/Main/Donate)
 
-2) Install CP210X Driver if needed
-   [https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers]
+2) Install CP210X Driver if needed<br>
+   [https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers)
   
-3) Open Arduino IDE > File > Preferences > Additional Board Manager URLs > Paste below link
+3) Open Arduino IDE > File > Preferences > Additional Board Manager URLs > Copy and Paste below link
    https://dl.espressif.com/dl/package_esp32_index.json
  
 if you have installed ESP8266 previously use separate above link with comma.  
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image2.png)
