@@ -131,6 +131,7 @@ Input Pullup is activated that means Input pin is connected with HIGH internally
 When we press push button ESP32 will detect press as LOW
 One Led is connected with GPIO 2 or If your ESP32 module contains Builtn in LED you dont need to connect externally.
 (Teacher will explain what is Serial Communication and its baud rate)
+[https://www.arduino.cc/reference/en/language/functions/communication/serial/](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
 
 ```
 /*
@@ -165,6 +166,50 @@ void loop() {
     digitalWrite(ledPin1, LOW);
   }
   
+}
+```
+## ESP32 Built-in Touch Sensor: 
+ESP32 has 10 built-in capacitive touch sensor(Teacher will explain what is capacitive touch) . We can use
+those sensors for input detection and implement in our various projects.
+In Arduino IDE we will define Touch sensors as T0, T1 , T2 and so on. Please see the block diagram of your ESP32 board 
+to see respective GPIO pin . e.g. T0 means Touch Button 1 which is GPIO pin 4
+touchRead(TOUTCH_PIN); function will return the value of Touch Pin. Usually when we touch this button value will decrease below 30 so ESP32 detects which pin has been touched. Some noise reduction technique is needed to reduce noise(Teacher will explain)
+[http://www.esp32learning.com/code/esp32-capacitive-touch-example.php](http://www.esp32learning.com/code/esp32-capacitive-touch-example.php)   
+
+```
+/***************************************************** 
+* ESP32 Touch Test and LED Ctrl
+* Touch pin ==> Touch0 is T0 which is on GPIO 4 (D4).
+* LED pin   ==> D2
+
+*****************************************************/
+
+#define TOUTCH_PIN T0 // ESP32 Pin D4
+#define LED_PIN 2
+int touch_value = 100;
+
+void setup()
+{
+  Serial.begin(115200);
+  delay(100); // give me time to bring up serial monitor
+  Serial.println("ESP32 Touch Test");
+  pinMode(LED_PIN, OUTPUT);
+  digitalWrite (LED_PIN, LOW);
+}
+
+void loop()
+{
+  touch_value = touchRead(TOUTCH_PIN);
+  Serial.println(touch_value);  // get value using T0 
+  if (touch_value < 50)
+  {
+    digitalWrite (LED_PIN, HIGH);
+  }
+  else
+  {
+    digitalWrite (LED_PIN, LOW);
+  }
+  delay(100);
 }
 ```
 
