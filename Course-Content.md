@@ -125,7 +125,7 @@ uint8_t pinState = digitalRead(0);
 //uint8_t means 8 bit integer . digitalRead will read pin state(HIGH or LOW) of GPIO pin.
 ```
 
-## LED Output and Button Input & Serial communication : 
+## LED Output and Button Input with Serial communication : 
 Push Button 1 is attached with GPIO 4 and GND.
 Input Pullup is activated that means Input pin is connected with HIGH internally.
 When we press push button ESP32 will detect press as LOW
@@ -168,6 +168,7 @@ void loop() {
   
 }
 ```
+**Teacher will Explain about Button Debounce **
 ## ESP32 Built-in Touch Sensor: 
 ESP32 has 10 built-in capacitive touch sensor(Teacher will explain what is capacitive touch) . We can use
 those sensors for input detection and implement in our various projects.
