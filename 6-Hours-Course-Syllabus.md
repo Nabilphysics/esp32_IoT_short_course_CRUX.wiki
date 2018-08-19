@@ -1,6 +1,7 @@
 # CRUX Internet of Things (IoT) Short Course - 6 Hours 
 ## Course Plan with LAB Class at CRUX
 ### [www.cruxbd.com](https://www.cruxbd.com)
+Course Teacher : <br>
 Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)
 Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , etc
 </br>Hour : 1
@@ -18,6 +19,7 @@ Hour : 2
 * LED Output and Button Input
 * Serial Communication with PC
 * ESP32 Touch
+* Timer
 
 Hour : 3
 
