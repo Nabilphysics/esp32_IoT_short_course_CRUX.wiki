@@ -214,6 +214,30 @@ void loop()
   delay(100);
 }
 ```
+## Control LED with Serial : 
+(Teacher Will Explain)
+
+```
+uint8_t ledPin = 2; //GPIO 2
+char state;
+void setup() {
+ pinMode(ledPin, OUTPUT);
+ Serial.begin(9600);
+}
+void loop() {
+ if (Serial.available() > 0) {
+   state = Serial.read();
+   if (state == 'H' || state == 'h') {
+     digitalWrite(ledPin, HIGH);
+   }
+   if (state == 'L' || state == 'l') {
+     digitalWrite(ledPin, LOW);
+   }
+ }
+ Serial.println(state);
+ delay(50);
+}
+```
 
 
 ## Project :
@@ -223,6 +247,31 @@ void loop()
 **Step 3:** Copy and Paste  Code to Arduino IDE<br>
 
 ```
+## OLED
+
+## WiFI Station, Wifi Web Server , AP, Captive Portal
+[Types of Wireless Network](https://commotionwireless.net/docs/cck/networking/types-of-wireless-networks/)
+**Access Points(AP):** <br>
+also known as AP or hotspots<br>
+
+Wifi Station :<br>
+[WiFi Station](https://en.wikipedia.org/wiki/Station_(networking)) 
+In IEEE 802.11 (Wi-Fi) terminology, a station (abbreviated as STA) is a device that has the capability to use the 802.11 protocol. For example, a station may be a laptop, a desktop PC, PDA, access point or Wi-Fi phone.<br>
+
+**WiFi Web Server:** <br>
+Using the WiFi library, your device will be able to answer a HTTP request. After opening a browser and navigating to your WiFi shield's IP address, your ESP32 will respond with HTML for a browser to display data.
+
+**Captive Portal :** <br>
+[Captive Portal Explanation Video](https://www.youtube.com/watch?v=-SWcfQX6lTQ)
+A captive portal is a web page which is displayed to newly connected users before they are granted broader access network resources.
+
+
+
+## WiFi Scan & connect
+
+
+
+
 /***************************************************
   Adafruit MQTT Library ESP32 Example
   Edited by Syed Razwanul Haque (Nabil)
