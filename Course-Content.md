@@ -238,15 +238,6 @@ void loop() {
  delay(50);
 }
 ```
-
-
-## Project :
-**Control 3 LED Using Smartphone App using Adafruit IoT Platform**<br>
-**Step 1:** Install Adafruit_mqtt Library in Arduino<br>
-**Step 2:** Create a free account in io.adafruit.com<br>
-**Step 3:** Copy and Paste  Code to Arduino IDE<br>
-
-```
 ## OLED
 
 ## WiFI Station, Wifi Web Server , AP, Captive Portal
@@ -269,9 +260,13 @@ A captive portal is a web page which is displayed to newly connected users befor
 
 ## WiFi Scan & connect
 
+## Project :
+**Control 3 LED Using Smartphone App using Adafruit IoT Platform**<br>
+**Step 1:** Install Adafruit_mqtt Library in Arduino<br>
+**Step 2:** Create a free account in io.adafruit.com<br>
+**Step 3:** Copy and Paste  Code to Arduino IDE<br>
 
-
-
+```
 /***************************************************
   Adafruit MQTT Library ESP32 Example
   Edited by Syed Razwanul Haque (Nabil)
