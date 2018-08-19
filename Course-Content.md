@@ -132,6 +132,7 @@ When we press push button ESP32 will detect press as LOW
 One Led is connected with GPIO 2 or If your ESP32 module contains Builtn in LED you dont need to connect externally.
 (Teacher will explain what is Serial Communication and its baud rate)
 [https://www.arduino.cc/reference/en/language/functions/communication/serial/](https://www.arduino.cc/reference/en/language/functions/communication/serial/)
+[Difference Between Serial.Write() and Serial.Print()](https://arduino.stackexchange.com/questions/10088/what-is-the-difference-between-serial-write-and-serial-print-and-when-are-they)
 
 ```
 /*
