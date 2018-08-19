@@ -101,11 +101,11 @@ void loop() {
   delay(500);                
 }
 ```
-**Programming Options for ESP32 : **
+## Programming Options for ESP32:
  
 Input, Output, PWM, Interrupt, WiFi AP, WiFi Scan, WiFi Connect, Web server, Bluetooth Normal, Bluetooth BLE, OTP, SD Card, HTTP Connection, File Server, SPI, SPIFFS, ESP NOW, DNS Server , etc
 
-**GPIO Output : **<br>
+**GPIO Output :** <br>
 General Purpose Input Output (GPIO) . When HIGH output is 3.3V and 0 when LOW<br>
 
 In setup. Usually setup function contains code those are necessary for configure ESP32 Board. <br>
