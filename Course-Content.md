@@ -292,19 +292,79 @@ void loop()
     delay(5000);
 }
 ```
+**Connect to a Specific SSID : ** <br>
+```
+/*
+ WiFi Web Server LED Blink
+
+ A simple web server that lets you blink an LED via the web.
+ This sketch will print the IP address of your WiFi Shield (once connected)
+ to the Serial monitor. From there, you can open that address in a web browser
+ to turn on and off the LED on pin 5.
+
+ If the IP address of your shield is yourAddress:
+ http://yourAddress/H turns the LED on
+ http://yourAddress/L turns it off
+
+ This example is written for a network using WPA encryption. For
+ WEP or WPA, change the Wifi.begin() call accordingly.
+
+ Circuit:
+ * WiFi shield attached
+ * LED attached to pin 5
+
+ created for arduino 25 Nov 2012
+ by Tom Igoe
+
+ported for sparkfun esp32 
+31.01.2017 by Jan Hendrik Berlin
+ 
+ */
+
+#include <WiFi.h>
+
+const char* ssid     = "yourssid";
+const char* password = "yourpasswd";
+
+void setup()
+{
+    Serial.begin(115200);
+    delay(10);
+    // We start by connecting to a WiFi network
+    Serial.println();
+    Serial.print("Connecting to ");
+    Serial.println(ssid);
+    WiFi.begin(ssid, password);
+
+    while (WiFi.status() != WL_CONNECTED) {
+        delay(500);
+        Serial.print(".");
+    }
+
+    Serial.println("");
+    Serial.println("WiFi connected.");
+    Serial.println("IP address: ");
+    Serial.println(WiFi.localIP());
+    
+ }
+
+ void loop(){
+   }
+```
 ## WiFI Station, Wifi Web Server , AP, Captive Portal
 [Types of Wireless Network](https://commotionwireless.net/docs/cck/networking/types-of-wireless-networks/) <br>
 **Access Points(AP):** <br>
 also known as AP or hotspots<br>
 
-Wifi Station :<br>
+**Wifi Station :**    <br>
 [WiFi Station](https://en.wikipedia.org/wiki/Station_(networking)) 
 In IEEE 802.11 (Wi-Fi) terminology, a station (abbreviated as STA) is a device that has the capability to use the 802.11 protocol. For example, a station may be a laptop, a desktop PC, PDA, access point or Wi-Fi phone.<br>
 
 **WiFi Web Server:** <br>
-Using the WiFi library, your device will be able to answer a HTTP request. After opening a browser and navigating to your WiFi shield's IP address, your ESP32 will respond with HTML for a browser to display data.
-```
+Using the WiFi library, your device will be able to answer a HTTP request. After opening a browser and navigating to your WiFi shield's IP address, your ESP32 will respond with HTML for a browser to display data.<br>
+
 File > Example > WiFi Web Server   (Teacher will explain the process)
+```
 /*
  WiFi Web Server LED Blink
 
