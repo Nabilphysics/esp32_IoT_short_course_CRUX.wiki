@@ -4,7 +4,7 @@
 Course Teacher : [Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)
 
 Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , etc
-</br>Hour : 1
+<br>Hour : 1<br>
 
 * What is IoT and its Use ?
 * ESP32 and Its board description , Input-Output , etc 
