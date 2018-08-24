@@ -103,7 +103,9 @@ void loop() {
 ```
 ## Programming Options for ESP32:
  
-Input, Output, PWM, Interrupt, WiFi AP, WiFi Scan, WiFi Connect, Web server, Bluetooth Normal, Bluetooth BLE, OTP, SD Card, HTTP Connection, File Server, SPI, SPIFFS, ESP NOW, DNS Server , etc
+Input, Output, PWM, Interrupt, WiFi AP, WiFi Scan, WiFi Connect, Web server, Bluetooth Normal, Bluetooth BLE, OTP, SD Card, HTTP Connection, File Server, SPI, SPIFFS, ESP NOW, DNS Server , Smart Config etc <br>
+
+ESP32 support AT Command.  
 
 **GPIO Output :** <br>
 General Purpose Input Output (GPIO) . When HIGH output is 3.3V and 0 when LOW<br>
@@ -241,7 +243,10 @@ void loop() {
 ## OLED
 ## WiFi Scan & connect
 From ESP32 Example you will find basic demo code for WiFi scan and connect to a SSID.<br>
-First it will disconnect from WiFi network if connected than it will scan . WiFi.scanNetworks() will return number of SSID available . WiFi.SSID() will return SSID and WiFi.RSSI() will return RF strength of this particular SSID.   
+First it will disconnect from WiFi network if connected than it will scan . WiFi.scanNetworks() will return number of SSID available . WiFi.SSID() will return SSID and WiFi.RSSI() will return RF strength of this particular SSID.<br>
+
+[WiFi Smartconfig](http://www.iotsharing.com/2017/05/how-to-use-smartconfig-on-esp32.html)(not in this course but its a topics of our long course) can be used which is a modern and smart system to send wifi ssid and password to client device so we dont need to hard codded wifi ssid and password. See this link for details [http://www.iotsharing.com/2017/05/how-to-use-smartconfig-on-esp32.html](http://www.iotsharing.com/2017/05/how-to-use-smartconfig-on-esp32.html)
+
 ```
 /*
  *  This sketch demonstrates how to scan WiFi networks.
