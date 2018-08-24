@@ -293,32 +293,14 @@ void loop()
 }
 ```
 **Connect to a Specific SSID : ** <br>
+If you want to give multiple SSID and Password and let ESP32 to choose which to connect based on WiFI Signal strength than you have to implement WiFi Multi. It will be covered in 30 Hours course or see the example in Arduino IDE
 ```
 /*
- WiFi Web Server LED Blink
-
- A simple web server that lets you blink an LED via the web.
- This sketch will print the IP address of your WiFi Shield (once connected)
- to the Serial monitor. From there, you can open that address in a web browser
- to turn on and off the LED on pin 5.
-
- If the IP address of your shield is yourAddress:
- http://yourAddress/H turns the LED on
- http://yourAddress/L turns it off
-
- This example is written for a network using WPA encryption. For
- WEP or WPA, change the Wifi.begin() call accordingly.
-
- Circuit:
- * WiFi shield attached
- * LED attached to pin 5
-
+ This example is written for a network using WPA(Wi-Fi Protected Access) encryption. For
+ WEP(Wired Equivalent Privacy) or WPA, change the Wifi.begin() call accordingly.
  created for arduino 25 Nov 2012
  by Tom Igoe
-
-ported for sparkfun esp32 
-31.01.2017 by Jan Hendrik Berlin
- 
+ Edited by Syed Razwanul Haque (Nabil)
  */
 
 #include <WiFi.h>
