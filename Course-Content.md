@@ -736,4 +736,39 @@ Adafruit_MQTT_Subscribe onoffbutton1 = Adafruit_MQTT_Subscribe(&mqtt, AIO_USERNA
 ![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image5.png)
 ![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image8.png)
 
+### ESP32 Bluetooth Example with Simple Project : 
+Built-in bluetooth is a great feature of ESP32. ESP32 support both Classic and BLE (Bluetooth Low Energy)<br>
+From ESP32 Datasheet we can see : 
+**Bluetooth Link Controller** <br>
+The link controller operates in three major states: standby, connection and sniff. It enables multiple connections,
+and other operations, such as inquiry, page, and secure simple-pairing, and therefore enables Piconet and Scatternet. Below are the features: <br>
 
+**• Classic Bluetooth**<br>
+– Device Discovery (inquiry, and inquiry scan)<br>
+– Connection establishment (page, and page scan)<br>
+– Multi-connections<br>
+– Asynchronous data reception and transmission<br>
+– Synchronous links (SCO/eSCO)<br>
+– Master/Slave Switch<br>
+– Adaptive Frequency Hopping and Channel assessment<br>
+– Broadcast encryption<br>
+– Authentication and encryption<br>
+– Secure Simple-Pairing<br>
+– Multi-point and scatternet management<br>
+– Sniff mode<br>
+– Connectionless Slave Broadcast (transmitter and receiver)<br>
+– Enhanced power control<br>
+– Ping
+<br>
+**• Bluetooth Low Energy**
+
+– Advertising<br>
+– Scanning<br>
+– Simultaneous advertising and scanning<br>
+– Multiple connections<br>
+– Asynchronous data reception and transmission<br>
+– Adaptive Frequency Hopping and Channel assessment<br>
+– Connection parameter update<br>
+– Data Length Extension<br>
+– Link Layer Encryption<br>
+– LE Ping<br>
