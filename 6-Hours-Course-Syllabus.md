@@ -36,7 +36,7 @@ Hour : 4
 Hour : 5 , 6
 
 * MQTT 
-* WiFI Manager
+* WiFI Manager & Smart Config
 * Making a Complete Project to Control 3 LED using Adafruit IoT
 * Bluetooth Example
 
