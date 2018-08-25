@@ -693,6 +693,8 @@ void loop() {
   }
 }
 ```
+## WiFI Manager & Smart Config : <br>
+In this course we hard coded wifi credentials in our code. But this is not useful in production condition. We can solve this problem by using WiFi Manager library or Smart Config. This topics will be discussed in our long course(30 Hours). Stay tuned in my github I ll publish that course ASAP. <br>
 ## MQTT : 
 See Details Here : [http://mqtt.org/faq](http://mqtt.org/faq) <br>
 MQTT stands for MQ Telemetry Transport. It is a publish/subscribe, extremely simple and lightweight messaging protocol, designed for constrained devices and low-bandwidth, high-latency or unreliable networks. The design principles are to minimise network bandwidth and device resource requirements whilst also attempting to ensure reliability and some degree of assurance of delivery. These principles also turn out to make the protocol ideal of the emerging “machine-to-machine” (M2M) or “Internet of Things” world of connected devices, and for mobile applications where bandwidth and battery power are at a premium.<br>
