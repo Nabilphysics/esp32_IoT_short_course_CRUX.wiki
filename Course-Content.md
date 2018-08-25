@@ -701,23 +701,25 @@ In this course we hard coded wifi credentials in our code. But this is not usefu
 [https://github.com/espressif/esp-idf/blob/v2.0/docs/api/peripherals/adc.rst](https://github.com/espressif/esp-idf/blob/v2.0/docs/api/peripherals/adc.rst)  <br>
 [https://whatis.techtarget.com/definition/analog-to-digital-conversion-ADC](https://whatis.techtarget.com/definition/analog-to-digital-conversion-ADC) <br>
 [https://learn.sparkfun.com/tutorials/analog-to-digital-conversion](https://learn.sparkfun.com/tutorials/analog-to-digital-conversion) <br>
+[https://www.youtube.com/watch?v=RlKMJknsNpo](https://www.youtube.com/watch?v=RlKMJknsNpo) <br> 
+[https://github.com/G6EJD/ESP32-ADC-Accuracy-Improvement-function](https://github.com/G6EJD/ESP32-ADC-Accuracy-Improvement-function)
 Analog to Digital Converter (ADC) is a feature that converts an analog voltage on a pin to a digital number. By converting from the analog world to the digital world, we can begin to use electronics to interface to the analog world around us. ESP32 integrates two 12-bit SAR ("Successive Approximation Register") ADCs (Analog to Digital Converters) and supports measurements on 18 channels (analog enabled pins). Some of these pins can be used to build a programmable gain amplifier which is used for the measurement of small analog signals.  The ADC on the ESP32 is a 12-bit meaning it has the ability to detect 4096 (2^12) discrete analog levels. We can use voltage divider with ADC to read analog voltage within a range. Higher the resolution more precisely it can read analog signal or we can say more small change it can detect. 
 The ADC driver API currently only supports ADC1 (9 channels, attached to GPIOs 32-39).
 Taking an ADC reading involves configuring the ADC with the desired precision and attentuation settings, and then calling adc1_get_voltage() to read the channel. It is also possible to read the internal hall effect sensor via ADC1.<br>
 <br>
 Some ADC functions for ESP32 
 ```
- analogReadResolution(12);             // Sets the sample bits and read resolution, default is 12-bit (0 - 4095), range is 9 - 12 bits
-  analogSetWidth(12);                   // Sets the sample bits and read resolution, default is 12-bit (0 - 4095), range is 9 - 12 bits
+analogReadResolution(12);// Sets the sample bits and read resolution, default is 12-bit (0 - 4095), range is 9 - 12 bits
+analogSetWidth(12);// Sets the sample bits and read resolution, default is 12-bit (0 - 4095), range is 9 - 12 bits
                                         //  9-bit gives an ADC range of 0-511
                                         // 10-bit gives an ADC range of 0-1023
                                         // 11-bit gives an ADC range of 0-2047
                                         // 12-bit gives an ADC range of 0-4095
-  analogSetCycles(8);                   // Set number of cycles per sample, default is 8 and provides an optimal result, range is 1 - 255
-  analogSetSamples(1);                  // Set number of samples in the range, default is 1, it has an effect on sensitivity has been multiplied
-  analogSetClockDiv(1);                 // Set the divider for the ADC clock, default is 1, range is 1 - 255
-  analogSetAttenuation(ADC_11db);       // Sets the input attenuation for ALL ADC inputs, default is ADC_11db, range is ADC_0db, ADC_2_5db, ADC_6db, ADC_11db
-  analogSetPinAttenuation(VP,ADC_11db); // Sets the input attenuation, default is ADC_11db, range is ADC_0db, ADC_2_5db, ADC_6db, ADC_11db
+analogSetCycles(8);// Set number of cycles per sample, default is 8 and provides an optimal result, range is 1 - 255
+analogSetSamples(1);// Set number of samples in the range, default is 1, it has an effect on sensitivity has been multiplied
+analogSetClockDiv(1);// Set the divider for the ADC clock, default is 1, range is 1 - 255
+analogSetAttenuation(ADC_11db);// Sets the input attenuation for ALL ADC inputs, default is ADC_11db, range is ADC_0db, ADC_2_5db, ADC_6db, ADC_11db
+analogSetPinAttenuation(VP,ADC_11db);// Sets the input attenuation, default is ADC_11db, range is ADC_0db, ADC_2_5db, ADC_6db, ADC_11db
                                         // ADC_0db provides no attenuation so IN/OUT = 1 / 1 an input of 3 volts remains at 3 volts before ADC measurement
                                         // ADC_2_5db provides an attenuation so that IN/OUT = 1 / 1.34 an input of 3 volts is reduced to 2.238 volts before ADC measurement
                                         // ADC_6db provides an attenuation so that IN/OUT = 1 / 2 an input of 3 volts is reduced to 1.500 volts before ADC measurement
