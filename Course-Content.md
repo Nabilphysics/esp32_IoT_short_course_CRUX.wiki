@@ -730,7 +730,47 @@ analogSetPinAttenuation(VP,ADC_11db);// Sets the input attenuation, default is A
   adcEnd(VP);                           // Get the result of the conversion (will wait if it have not finished), returns 16-bit integer result
   */
 ```
+### Simple ADC read : 
+```
+// This code will read ADC value and also measure time of conversion. 
+void setup() {
+  Serial.begin(115200);
+}
+void loop() {
+   int timer  = micros();
+   Serial.print(analogRead(13));
+   Serial.print("  ");
+   Serial.println(micros() - timer);
+}
+```
+### Read Voltage (Teacher will explain about code and Circuit):
+```
+/*
+  
+  ReadAnalogVoltage with ESP32
+  Edited by Syed Razwanul Haque Nabil, www.github.com/Nabilphysics
+  Original Code from Arduino Example
+  Reads an analog input on pin 0, converts it to voltage, and prints the result to the Serial Monitor.
+  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +3.3V and ground.
+  This example code is in the public domain.
+ */
 
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 115200 bits per second:
+  Serial.begin(115200);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  int sensorValue = analogRead(13); //GPIO 13
+  // Convert the analog reading (which goes from 0 - 4095) to a voltage (0 - 3.3V):
+  float voltage = sensorValue * (3.3 / 4095.0);
+  // print out the value you read:
+  Serial.println(voltage);
+}
+```
 ## MQTT : 
 See Details Here : [http://mqtt.org/faq](http://mqtt.org/faq) <br>
 MQTT stands for MQ Telemetry Transport. It is a publish/subscribe, extremely simple and lightweight messaging protocol, designed for constrained devices and low-bandwidth, high-latency or unreliable networks. The design principles are to minimise network bandwidth and device resource requirements whilst also attempting to ensure reliability and some degree of assurance of delivery. These principles also turn out to make the protocol ideal of the emerging “machine-to-machine” (M2M) or “Internet of Things” world of connected devices, and for mobile applications where bandwidth and battery power are at a premium.<br>
