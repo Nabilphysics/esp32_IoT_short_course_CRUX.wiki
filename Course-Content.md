@@ -693,8 +693,13 @@ void loop() {
   }
 }
 ```
+## MQTT : 
+See Details Here : [http://mqtt.org/faq](http://mqtt.org/faq) <br>
+MQTT stands for MQ Telemetry Transport. It is a publish/subscribe, extremely simple and lightweight messaging protocol, designed for constrained devices and low-bandwidth, high-latency or unreliable networks. The design principles are to minimise network bandwidth and device resource requirements whilst also attempting to ensure reliability and some degree of assurance of delivery. These principles also turn out to make the protocol ideal of the emerging “machine-to-machine” (M2M) or “Internet of Things” world of connected devices, and for mobile applications where bandwidth and battery power are at a premium.<br>
 
-
+**Some important topics must need to understand about MQTT is MQTT Broker, Publish, Subscribe. Teacher will explain about this topics briefly**. Some Links : <br>
+[https://www.youtube.com/watch?v=2aHV2Fn0I60](https://www.youtube.com/watch?v=2aHV2Fn0I60) <br>
+[https://www.youtube.com/watch?v=iRUI3y3all4](https://www.youtube.com/watch?v=iRUI3y3all4) <br>
 
 ## Project :
 **Control 3 LED Using Smartphone App using Adafruit IoT Platform**<br>
