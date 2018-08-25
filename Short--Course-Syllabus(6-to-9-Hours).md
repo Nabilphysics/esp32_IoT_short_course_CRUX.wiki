@@ -24,6 +24,7 @@ Hour : 2
 Hour : 3
 
 * Control LED with Serial
+* Basic Electronics About ESP32 (Power , Voltage Level, Level Conversion ,etc)
 * OLED 
 * WiFI Station, Server , AP, Captive Portal 
 * WiFi Scan & connect
