@@ -40,4 +40,6 @@ Hour : 5 , 6
 * Making a Complete Project to Control 3 LED using Adafruit IoT
 * Bluetooth Example
 
+Hour : 7, 8, 9 <br>
+Discussion, Problem Solving , etc <br>
 Extra : EEPROM, PWM, Motor Control Theory, Servo Control Theory , etc
