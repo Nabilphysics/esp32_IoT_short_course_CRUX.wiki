@@ -126,7 +126,34 @@ pinMode(4, INPUT_PULLUP);
 uint8_t pinState = digitalRead(0);
 //uint8_t means 8 bit integer . digitalRead will read pin state(HIGH or LOW) of GPIO pin.
 ```
+**Toggle LED Example :** <br>
+```
+//ESP32 Toggle LED Example
+// Circuit: Connect and Push Button between GPIO 13 and GND
+//Edited by
+//Syed Razwanul Haque Nabil , CRUX 
+int ledPin =2;
+int buttonPin =13;
+int buttonState = 0;
+int ledState = 0;
 
+void setup() {
+ pinMode(ledPin,OUTPUT);
+ pinMode(buttonPin, INPUT_PULLUP);
+}
+
+void loop() {
+  int reading = digitalRead(buttonPin);
+  if(reading != buttonState ){
+    delay(30); //debounce 
+    buttonState = reading;
+   if(buttonState == LOW){ 
+    ledState = !ledState;
+   }
+   digitalWrite(ledPin, ledState);
+  }
+}
+```
 ## LED Output and Button Input with Serial communication : 
 Push Button 1 is attached with GPIO 4 and GND.
 Input Pullup is activated that means Input pin is connected with HIGH internally.
@@ -706,6 +733,9 @@ In this course we hard coded wifi credentials in our code. But this is not usefu
 Analog to Digital Converter (ADC) is a feature that converts an analog voltage on a pin to a digital number. By converting from the analog world to the digital world, we can begin to use electronics to interface to the analog world around us. ESP32 integrates two 12-bit SAR ("Successive Approximation Register") ADCs (Analog to Digital Converters) and supports measurements on 18 channels (analog enabled pins). Some of these pins can be used to build a programmable gain amplifier which is used for the measurement of small analog signals.  The ADC on the ESP32 is a 12-bit meaning it has the ability to detect 4096 (2^12) discrete analog levels. We can use voltage divider with ADC to read analog voltage within a range. Higher the resolution more precisely it can read analog signal or we can say more small change it can detect. 
 The ADC driver API currently only supports ADC1 (9 channels, attached to GPIOs 32-39).
 Taking an ADC reading involves configuring the ADC with the desired precision and attentuation settings, and then calling adc1_get_voltage() to read the channel. It is also possible to read the internal hall effect sensor via ADC1.<br>
+But before you apply any voltage to your ADC pin, you need to make sure that you’re using a device that only outputs 3.3V. Otherwise you might need to use a voltage divider. <br>
+Voltage Divider Equation is : <br>
+![](https://github.com/Nabilphysics/esp32_IoT_Course_short/blob/master/image/voltage-divider-equation.png)
 <br>
 Some ADC functions for ESP32 
 ```
@@ -732,13 +762,13 @@ analogSetPinAttenuation(VP,ADC_11db);// Sets the input attenuation, default is A
 ```
 ### Simple ADC read : 
 ```
-// This code will read ADC value and also measure time of conversion. 
+// This code will read ADC value and also measure time taken for conversion. 
 void setup() {
   Serial.begin(115200);
 }
 void loop() {
    int timer  = micros();
-   Serial.print(analogRead(13));
+   Serial.print(analogRead(13)); //GPIO 13
    Serial.print("  ");
    Serial.println(micros() - timer);
 }
@@ -771,6 +801,12 @@ void loop() {
   Serial.println(voltage);
 }
 ```
+## Reading Weather Info Using openweather API : <br>
+API means Application Programming Interface. openweather provide its weather data using API call.<br>
+(Course Teacher Will Explain)
+See the instruction in this code<br>
+[https://github.com/Nabilphysics/esp32_weather](https://github.com/Nabilphysics/esp32_weather) <br>
+ 
 ## MQTT : 
 See Details Here : [http://mqtt.org/faq](http://mqtt.org/faq) <br>
 MQTT stands for MQ Telemetry Transport. It is a publish/subscribe, extremely simple and lightweight messaging protocol, designed for constrained devices and low-bandwidth, high-latency or unreliable networks. The design principles are to minimise network bandwidth and device resource requirements whilst also attempting to ensure reliability and some degree of assurance of delivery. These principles also turn out to make the protocol ideal of the emerging “machine-to-machine” (M2M) or “Internet of Things” world of connected devices, and for mobile applications where bandwidth and battery power are at a premium.<br>
