@@ -82,6 +82,9 @@ if you have installed ESP8266 previously use separate above link with comma.
 ![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image2.png)
 4) Tools > Boards > Boards Manager > “Type ESP32” > Install 
 ![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image9.png)
+<br>
+Another Alternative is VS Code with Platform IO <br>
+[http://docs.platformio.org/en/latest/ide/vscode.html](http://docs.platformio.org/en/latest/ide/vscode.html)
 
 **Test With LED Blinking Code :** 
 Attach LED with a 1K resistor . If your module have built-in LED than make sure you enter the right GPIO(General Purpose Input Output) Pin. Now copy and paste code and upload to board. 
