@@ -1142,4 +1142,6 @@ BLE will be discussed in Long Course  <br>
 
 ## Motor Driver with ESP32 : <br>
 [https://randomnerdtutorials.com/esp32-dc-motor-l298n-motor-driver-control-speed-direction/](https://randomnerdtutorials.com/esp32-dc-motor-l298n-motor-driver-control-speed-direction/)
-
+<br>
+**Bangla Tutorial For Motor Control :** <br>
+[https://youtu.be/5ortz6qBApQ](https://youtu.be/5ortz6qBApQ)
