@@ -1138,4 +1138,8 @@ void loop() {
 **Step 2:** Open App than Scan and Connect with ESP32 . Now Send H or h for LED HIGH and l or L for LED LOW.<br>
 **Step 3:** Make some cool project like ESP32 Bluetooth Controlled Car/Robot<br>
 
-BLE will be discussed in Long Course  
+BLE will be discussed in Long Course  <br>
+
+## Motor Driver with ESP32 : <br>
+[https://randomnerdtutorials.com/esp32-dc-motor-l298n-motor-driver-control-speed-direction/](https://randomnerdtutorials.com/esp32-dc-motor-l298n-motor-driver-control-speed-direction/)
+
