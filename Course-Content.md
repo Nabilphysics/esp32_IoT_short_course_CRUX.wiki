@@ -275,6 +275,7 @@ void loop() {
 Step 1 : Download Library from Library manager
 Step 2 : Upload the code
 ![](https://github.com/Nabilphysics/esp32_IoT_short_course_CRUX/blob/master/image/oled_esp32.JPG) 
+
 ```
 /**
  * The MIT License (MIT)
@@ -305,7 +306,6 @@ Step 2 : Upload the code
  * https://thingpulse.com
  *
  */
-```
 // Include the correct display library
 // For a connection via I2C using Wire include
 #include <Wire.h>  // Only needed for Arduino 1.6.5 and earlier
@@ -383,6 +383,7 @@ void loop() {
   display.display();
   delay(1000);
 }
+```
 
 ## WiFi Scan & connect
 From ESP32 Example you will find basic demo code for WiFi scan and connect to a SSID.<br>
