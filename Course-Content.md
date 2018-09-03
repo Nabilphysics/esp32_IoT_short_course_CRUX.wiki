@@ -357,11 +357,13 @@ void drawFontFaceDemo() {
     // Font Demo1
     // create more fonts at http://oleddisplay.squix.ch/
     display.setTextAlignment(TEXT_ALIGN_LEFT);
-    display.setFont(ArialMT_Plain_10);
-    display.drawString(0, 0, "WWW.CRUXBD.COM");
+    display.setFont(ArialMT_Plain_10); //font and font size
+    display.drawString(0, 0, "WWW.CRUXBD.COM");// (x-axis,y-axis, text)
     display.setFont(ArialMT_Plain_16);
-    display.drawString(0, 10, "CRUX");
+    //Previous font size 10 so we start "CRUX" after 10 so display.drawString(0, 10, "CRUX"); 
+    display.drawString(0, 10, "CRUX"); 
     display.setFont(ArialMT_Plain_24);
+    //Previous font size 10 than 16. Total=26 so we start "CRUX" after 26 so display.drawString(0, 10, "CRUX"); 
     display.drawString(0, 26, "CRUX");
 }
 
