@@ -62,7 +62,7 @@ Wake up from GPIO interrupt, timer, ADC measurements, capacitive touch sensor in
 * https://www.youtube.com/watch?v=s12XuR7BJkw
 * https://www.youtube.com/watch?v=-769_YIeGmI
 
-Various company produce various ESP-32 based module for easy prototyping. Those boards includes USB communication, Power management, Display ,etc depends on manufacturer.
+Espressif makes several single and dual core ESP32 module. Using those modules Various company produce various ESP-32 based board for easy prototyping. Those development boards includes USB communication, Power management, Display ,etc depends on manufacturer.
 
 ### Module that we are using : <br>
 [http://s.click.aliexpress.com/e/cnLGXW0o](http://s.click.aliexpress.com/e/cnLGXW0o)
