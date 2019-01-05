@@ -65,8 +65,8 @@ Wake up from GPIO interrupt, timer, ADC measurements, capacitive touch sensor in
 Espressif makes several single and dual core ESP32 module. Using those modules Various company produce various ESP-32 based board for easy prototyping. Those development boards includes USB communication, Power management, Display ,etc depends on manufacturer.
 
 ### Module that we are using : <br>
-[http://s.click.aliexpress.com/e/cnLGXW0o](http://s.click.aliexpress.com/e/cnLGXW0o)
-![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/image6.png)
+[http://s.click.aliexpress.com/e/cZmbc3tQ](http://s.click.aliexpress.com/e/cZmbc3tQ)
+![](https://github.com/Nabilphysics/IoT-6hours/blob/master/image/esp32_fig.png)
 
 **Installation :**
 1) Install Arduino IDE from this link
