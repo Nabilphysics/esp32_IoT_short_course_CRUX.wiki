@@ -104,9 +104,9 @@ void loop() {
   delay(500);                
 }
 ```
-## Programming Options for ESP32:
- 
-Input, Output, PWM, Interrupt, WiFi AP, WiFi Scan, WiFi Connect, Web server, Bluetooth Normal, Bluetooth BLE, OTP, SD Card, HTTP Connection, File Server, SPI, SPIFFS, ESP NOW, DNS Server , Smart Config etc <br>
+## Programming Options (Functionality) of ESP32:
+ESP32 has lots of functionality. Such as >
+GPIO Input,GPIO Output, PWM, Interrupt, WiFi AP, WiFi Scan, WiFi Connect, Web server, Bluetooth Normal, Bluetooth Low Energ (BLE), OTP, SD Card, HTTP Connection, File Server, SPI, SPIFFS, ESP NOW, DNS Server , SPI,I2C, Smart Config etc <br>
 
 ESP32 support AT Command.  
 
